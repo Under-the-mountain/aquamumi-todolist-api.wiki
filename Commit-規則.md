@@ -1,1 +1,7 @@
-Welcome to the aquamumi-todolist wiki!
+主要分幾個
+
+- [新增]
+- [修改] (以bug為主)
+- [更新] (比較像是優化)
+- [刪除]
+- [設定] (比如像是環境檔案、或者是composer之類的東西改變)
